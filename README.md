@@ -51,7 +51,7 @@ HirePrep-AI/
 ### Step 0: Clone the Repository
 Open your terminal and clone the repository to your local machine:
 ```bash
-git clone <your-github-repo-url>
+git clone <https://github.com/raman00-7/HirePrep-AI>
 cd HirePrep-AI
 ```
 
